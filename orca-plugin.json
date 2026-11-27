@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 2,
+  "id": "shortcut-studio",
+  "name": "Shortcut Studio",
+  "version": "1.1.0",
+  "description": "Eight configurable shortcut slots that run ordered Orca action macros.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "capabilities": [
+    { "kind": "storage:own" },
+    { "kind": "workspace:write" }
+  ],
+  "contributes": {
+    "panels": [
+      {
+        "id": "shortcut-studio",
+        "title": "Shortcut Studio",
+        "icon": "zap",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "commands": [
+      { "id": "shortcut-studio.slot-1", "title": "Run Shortcut Studio Slot 1", "when": "global" },
+      { "id": "shortcut-studio.slot-2", "title": "Run Shortcut Studio Slot 2", "when": "global" },
+      { "id": "shortcut-studio.slot-3", "title": "Run Shortcut Studio Slot 3", "when": "global" },
+      { "id": "shortcut-studio.slot-4", "title": "Run Shortcut Studio Slot 4", "when": "global" },
+      { "id": "shortcut-studio.slot-5", "title": "Run Shortcut Studio Slot 5", "when": "global" },
+      { "id": "shortcut-studio.slot-6", "title": "Run Shortcut Studio Slot 6", "when": "global" },
+      { "id": "shortcut-studio.slot-7", "title": "Run Shortcut Studio Slot 7", "when": "global" },
+      { "id": "shortcut-studio.slot-8", "title": "Run Shortcut Studio Slot 8", "when": "global" }
+    ]
+  }
+}
